@@ -1,0 +1,2 @@
+drwxrwxr-x 2 berra kulup 4096 Dec  1 14:44 /srv/kulup
+kulup:x:1001:berra
