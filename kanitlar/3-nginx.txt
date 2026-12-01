@@ -1,0 +1,6 @@
+● nginx.service - A high performance web server and a reverse proxy server
+     Loaded: loaded (/usr/lib/systemd/system/nginx.service; enabled; preset: enabled)
+     Active: active (running) since Tue 2026-12-01 15:06:15 +03; 1s ago
+ Invocation: dfeb86d6cebe4677abccdeb94e313757
+       Docs: man:nginx(8)
+enabled
