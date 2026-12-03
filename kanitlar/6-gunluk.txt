@@ -1,0 +1,5 @@
+::1 - - [03/Dec/2026:20:14:22 +0300] "HEAD / HTTP/1.1" 200 0 "-" "curl/8.18.0"
+::1 - - [03/Dec/2026:20:14:59 +0300] "GET / HTTP/1.1" 200 298 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+::1 - - [03/Dec/2026:20:14:59 +0300] "GET /favicon.ico HTTP/1.1" 404 197 "http://localhost:8072/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+::1 - - [03/Dec/2026:20:16:44 +0300] "GET / HTTP/1.1" 200 391 "-" "curl/8.18.0"
+::1 - - [03/Dec/2026:20:16:44 +0300] "GET /yok-boyle-bir-sayfa HTTP/1.1" 404 162 "-" "curl/8.18.0"
