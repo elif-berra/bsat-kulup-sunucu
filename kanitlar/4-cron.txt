@@ -1,0 +1,2 @@
+*/5 * * * * /home/berra/kulup-sunucu/duyuru.sh
+-rwxr-xr-x 1 berra berra 468 Dec  3 20:01 duyuru.sh
