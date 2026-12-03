@@ -1,0 +1,4 @@
+total 4.0K
+-rw-r--r-- 1 berra berra 442 Dec  3 20:21 kulup-2026-12-03.tar.gz
+srv/kulup/
+srv/kulup/index.html
